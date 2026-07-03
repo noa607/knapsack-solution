@@ -40,3 +40,4 @@ for i in range(2**n):# 2のn乗回総当たり
 print("最高値段", best_value)
 print("最大容量", best_weight)
 print("組み合わせ", best_combination)
+#変更
